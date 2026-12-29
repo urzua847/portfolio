@@ -308,7 +308,7 @@ section h2::after {
 /* --- Projects Grid --- */
 .grid-proyectos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
 
@@ -327,25 +327,56 @@ section h2::after {
 .proyecto-card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-lg);
-    border-color: rgba(37, 99, 235, 0.1);
+    border-color: rgba(37, 99, 235, 0.15);
+}
+
+.proyecto-tipo {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
 }
 
 .proyecto-card h3 {
-    font-size: 1.5rem;
-    margin-bottom: 1rem;
+    font-size: 1.45rem;
+    margin-bottom: 0.85rem;
     color: var(--color-text-primary);
 }
 
 .proyecto-card p {
     color: var(--color-text-secondary);
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.25rem;
     flex-grow: 1;
 }
 
+.proyecto-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-tag {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    background-color: var(--color-bg);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 0.25rem 0.65rem;
+    border-radius: 9999px;
+}
+
 .proyecto-card a {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
     background-color: var(--color-bg);
     color: var(--color-primary);
+    border: 1px solid rgba(37, 99, 235, 0.15);
     padding: 0.75rem 1.5rem;
     border-radius: var(--radius-sm);
     font-weight: 600;
@@ -355,13 +386,29 @@ section h2::after {
 
 .proyecto-card a:hover {
     background-color: var(--color-primary);
+    border-color: var(--color-primary);
     color: white;
+}
+
+.proyecto-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--color-bg);
+    color: var(--color-text-secondary);
+    border: 1px dashed rgba(0, 0, 0, 0.12);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: center;
 }
 
 /* --- Skills Cards (NEW) --- */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
     gap: 1.5rem;
 }
 
@@ -465,6 +512,14 @@ footer p {
     nav {
         gap: 1rem;
     }
+
+    .grid-proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    }
 }
 
 /* --- Dark Mode Variables --- */
@@ -492,6 +547,25 @@ footer p {
 [data-theme="dark"] .skill-card span {
     background: rgba(255, 255, 255, 0.05);
     color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .tech-tag {
+    background-color: rgba(255, 255, 255, 0.06);
+    border-color: rgba(255, 255, 255, 0.08);
+    color: var(--color-text-secondary);
+}
+
+[data-theme="dark"] .proyecto-card a {
+    border-color: rgba(59, 130, 246, 0.25);
+}
+
+[data-theme="dark"] .proyecto-card a:hover {
+    border-color: var(--color-primary);
+}
+
+[data-theme="dark"] .proyecto-status {
+    background-color: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.14);
 }
 
 /* --- Toggle Button --- */
@@ -548,4 +622,13 @@ footer p {
 
 .grid-proyectos .proyecto-card:nth-child(3) {
     transition-delay: 300ms;
+}
+
+.grid-proyectos .proyecto-card:nth-child(4) {
+    transition-delay: 450ms;
+}
+
+.grid-proyectos .proyecto-card:hover,
+.skills-grid .skill-card:hover {
+    transition-delay: 0ms;
 }

@@ -5,7 +5,7 @@
     <meta charset="utf-8" />
     <title>Portafolio - Carlos Urzúa</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Portafolio profesional de [Tu Nombre], estudiante de Informática en la UBB." />
+    <meta name="description" content="Portafolio profesional de Carlos Urzúa Mansilla, Ingeniero de Software y Desarrollador Fullstack." />
     <link rel="stylesheet" href="assets/styles.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -61,21 +61,80 @@
             <h2>Proyectos Destacados</h2>
             <div class="grid-proyectos">
                 <div class="proyecto-card">
-                    <h3>Asistente de Calendario con IA</h3>
-                    <p>Un bot conversacional inteligente que se integra con WhatsApp para gestionar eventos de Google
-                        Calendar. Utiliza IA (Google Gemini) para interpretar comandos en lenguaje natural, permitiendo
-                        agendar, editar, consultar y cancelar citas de forma rápida y eficiente, directamente desde el
-                        chat.</p>
-                    <a href="https://github.com/urzua847/asistente-calendario" target="_blank">Ver Código</a>
+                    <span class="proyecto-tipo">SaaS · ERP</span>
+                    <h3>Gestorage</h3>
+                    <p>Plataforma SaaS multi-tenant para la gestión integral de arriendo de bodegas (self-storage).
+                        Cubre el flujo comercial completo —cotizaciones, contratos con anexos, facturación electrónica
+                        exportable a Nubox, cobranza, conciliación bancaria y analítica de ocupación e ingresos— con
+                        aislamiento por fila (RLS) en PostgreSQL y despliegue en la nube.</p>
+                    <div class="proyecto-tags">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Prisma</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Supabase</span>
+                        <span class="tech-tag">Tailwind CSS</span>
+                    </div>
+                    <span class="proyecto-status"><i class="fas fa-lock"></i> Repositorio Privado</span>
                 </div>
 
                 <div class="proyecto-card">
+                    <span class="proyecto-tipo">Edge Computing · IoT · SaaS</span>
+                    <h3>KlipGol</h3>
+                    <p>Plataforma híbrida de repetición instantánea para complejos deportivos. Un pulsador industrial
+                        con ESP32 dispara la captura de los últimos 30 segundos desde cámaras IP RTSP mediante un Edge
+                        Worker en Node.js y FFmpeg con búfer circular y cola offline, generando clips HD y verticales
+                        (9:16) almacenados en Cloudflare R2 y monetizados por código QR con Mercado Pago.</p>
+                    <div class="proyecto-tags">
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">FFmpeg</span>
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Cloudflare R2</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                    <span class="proyecto-status"><i class="fas fa-lock"></i> Repositorio Privado</span>
+                </div>
+
+                <div class="proyecto-card">
+                    <span class="proyecto-tipo">Visión por Computadora · Deep Learning</span>
+                    <h3>Detector de Enemigos en SM64</h3>
+                    <p>Modelo de detección de objetos en tiempo real basado en YOLOv11n para identificar y clasificar
+                        enemigos (Boo, Goomba y Koopa) en Super Mario 64. Entrenado con GPU CUDA sobre un dataset propio
+                        de 1.334 imágenes y 1.988 anotaciones etiquetadas en Roboflow, alcanzando 98,97% de mAP@0.5 y
+                        98,96% de F1-Score frente a baja resolución poligonal y fondos complejos.</p>
+                    <div class="proyecto-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">YOLOv11</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Roboflow</span>
+                        <span class="tech-tag">CUDA</span>
+                    </div>
+                    <a href="https://github.com/urzua847/Vision_SM64_Yolo" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-github"></i> Ver Código
+                    </a>
+                </div>
+
+                <div class="proyecto-card">
+                    <span class="proyecto-tipo">ERP · Trazabilidad</span>
                     <h3>Sistema de Trazabilidad y Gestión de Inventario</h3>
                     <p>Aplicación web para monitorear la trazabilidad de productos del mar, desde la recepción hasta su
                         distribución. El sistema optimiza la cadena de suministro a través de la gestión de inventario
                         en tiempo real, registrando cada proceso para asegurar la integridad y el control total de los
                         productos.</p>
-                    <a href="[Enlace al repositorio en GitHub o demo]" target="_blank">Ver Código</a>
+                    <div class="proyecto-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">Express</span>
+                        <span class="tech-tag">TypeORM</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                    <span class="proyecto-status"><i class="fas fa-lock"></i> Repositorio Privado</span>
                 </div>
 
             </div>
@@ -91,13 +150,18 @@
                     <span>Lenguaje</span>
                 </div>
                 <div class="skill-card">
-                    <i class="fab fa-java"></i>
-                    <h4>Java</h4>
+                    <i class="fas fa-code"></i>
+                    <h4>TypeScript</h4>
                     <span>Lenguaje</span>
                 </div>
                 <div class="skill-card">
                     <i class="fab fa-js"></i>
                     <h4>JavaScript</h4>
+                    <span>Lenguaje</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java"></i>
+                    <h4>Java</h4>
                     <span>Lenguaje</span>
                 </div>
 
@@ -106,6 +170,16 @@
                     <i class="fab fa-react"></i>
                     <h4>React</h4>
                     <span>Frontend</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-layer-group"></i>
+                    <h4>Next.js</h4>
+                    <span>Fullstack</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i>
+                    <h4>Node.js</h4>
+                    <span>Backend</span>
                 </div>
                 <div class="skill-card">
                     <i class="fas fa-server"></i>
